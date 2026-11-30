@@ -476,7 +476,7 @@ describe("Obsidian Manifest & Codebase Hygiene Gate", () => {
   it("21. enforces Obsidian manifest.json rules (valid semver, id without 'obsidian' or '-plugin', <250 char description)", () => {
     const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "manifest.json"), "utf8"));
     const versions = JSON.parse(fs.readFileSync(path.join(ROOT, "versions.json"), "utf8"));
-    expect(manifest.id).toBe("mindmap-studio");
+    expect(manifest.id).toBe("eclipse-mindmap-studio");
     expect(manifest.id).not.toContain("obsidian");
     expect(manifest.id.endsWith("plugin")).toBe(false);
     expect(manifest.name).toBe("MindMap Studio");
