@@ -1,6 +1,6 @@
 # Obsidian Community Plugins Submission Kit - MindMap Studio (`0.1.0`)
 
-**Plugin ID** : `mindmap-studio`
+**Plugin ID** : `eclipse-mindmap-studio`
 **Display Name** : `MindMap Studio`
 **Version / Release Tag** : `0.1.0` (exact match with `manifest.json` without `v` prefix, per [Obsidian Submission Requirements](https://docs.obsidian.md/Plugins/Releasing/Submission+requirements+for+plugins))
 **Minimum Obsidian Version** : `1.5.0` (`versions.json` -> `{"0.1.0": "1.5.0"}`)
@@ -17,7 +17,7 @@ Append the following object at the end of the JSON array in `community-plugins.j
 
 ```json
   {
-    "id": "mindmap-studio",
+    "id": "eclipse-mindmap-studio",
     "name": "MindMap Studio",
     "author": "Eclipse Technology",
     "description": "Render interactive Markdown mind maps with folder rollups, visual node editing, and SVG, PNG, Mermaid, and HTML slide exports.",
