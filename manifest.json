@@ -1,0 +1,11 @@
+{
+  "id": "mindmap-studio",
+  "name": "MindMap Studio",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Render interactive Markdown mind maps with folder rollups, visual node editing, and SVG, PNG, Mermaid, and HTML slide exports.",
+  "author": "Eclipse Technology",
+  "authorUrl": "https://eclipse-technology.eu",
+  "fundingUrl": "https://github.com/sponsors/eldertek",
+  "isDesktopOnly": false
+}

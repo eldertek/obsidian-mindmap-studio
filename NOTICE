@@ -1,0 +1,11 @@
+Third-Party Notices - Obsidian MindMap Studio v0.1.0
+
+1. Original Obsidian Mind Map Concept
+   Repository: https://github.com/lynchjames/obsidian-mind-map
+   License: MIT License
+   Copyright (c) 2020 James Lynch
+
+2. Eclipse Technology Modernization & Offline Ed25519 Pro Toolkit
+   Maintained by Eclipse Technology (https://eclipse-technology.eu)
+   Core Markdown-to-SVG Mind Map engine, Obsidian 1.5+ theme sync, and keyboard navigation remain free and open under the MIT License.
+   Optional Pro features (multi-note/folder vault rollup, bi-directional visual AST editing, and watermark-free SVG/PNG/Mermaid/HTML Slides exports) can be unlocked via a 100% offline Ed25519 license key (OMM1.*) with zero network telemetry.

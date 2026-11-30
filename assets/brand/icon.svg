@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="MindMap Studio icon">
+  <title>MindMap Studio</title>
+  <desc>Editorial cartography and Markdown mind map emblem on Botanical Cypress canvas with Terracotta root hub and three ivory branch nodes.</desc>
+  <rect x="0" y="0" width="1200" height="1200" fill="#0F5247" />
+  
+  <g fill="none">
+    <path d="M 310 600 C 520 600, 525 270, 740 270" stroke="#FFFFFF" stroke-width="62" stroke-linecap="round" />
+    <path d="M 310 600 L 760 600" stroke="#FFFFFF" stroke-width="62" stroke-linecap="round" />
+    <path d="M 310 600 C 520 600, 525 930, 740 930" stroke="#FFFFFF" stroke-width="62" stroke-linecap="round" />
+  </g>
+  <rect x="688" y="184" width="356" height="172" rx="86" fill="#FFFFFF" />
+  <circle cx="776" cy="270" r="30" fill="#0F5247" />
+  <rect x="724" y="514" width="356" height="172" rx="86" fill="#FFFFFF" />
+  <circle cx="812" cy="600" r="30" fill="#D95D30" />
+  <rect x="688" y="844" width="356" height="172" rx="86" fill="#FFFFFF" />
+  <circle cx="776" cy="930" r="30" fill="#0F5247" />
+  <circle cx="306" cy="600" r="206" fill="#0F5247" />
+  <circle cx="306" cy="600" r="168" fill="#D95D30" />
+  <circle cx="306" cy="600" r="62" fill="#FFFFFF" />
+
+</svg>

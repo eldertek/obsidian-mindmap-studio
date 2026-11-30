@@ -1,0 +1,41 @@
+{
+  "name": "obsidian-mindmap-studio",
+  "version": "0.1.0",
+  "description": "MindMap Studio for Obsidian - Interactive Markdown mind maps with Cypress Atlas editorial identity and optional offline Ed25519 Pro toolkit.",
+  "main": "main.js",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eldertek/obsidian-mindmap-studio.git"
+  },
+  "homepage": "https://github.com/eldertek/obsidian-mindmap-studio#readme",
+  "bugs": {
+    "url": "https://github.com/eldertek/obsidian-mindmap-studio/issues"
+  },
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "package": "node tools/package_release.mjs"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "mindmap",
+    "markdown",
+    "knowledge-graph",
+    "svg",
+    "mermaid",
+    "slides"
+  ],
+  "author": "Eclipse Technology (André Théo LAURET)",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.7.2",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

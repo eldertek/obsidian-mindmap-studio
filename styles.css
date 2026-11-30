@@ -1,0 +1,237 @@
+/* MindMap Studio v0.1.0 - Botanical Atlas & Terracotta Editorial Identity
+ * Harmonized with Obsidian native light and dark theme variables.
+ */
+
+.omm-view-root,
+.omm-settings-root {
+  --omm-brand: #0F5247;
+  --omm-brand-hover: #0B3E36;
+  --omm-brand-on: #FFFFFF;
+  --omm-brand-soft: rgba(15, 82, 71, 0.12);
+  --omm-brand-border: rgba(15, 82, 71, 0.34);
+  --omm-terracotta: #C25127;
+  --omm-terracotta-soft: rgba(194, 81, 39, 0.12);
+  --omm-canvas-bg: var(--background-primary, #F9FAF8);
+  --omm-surface-bg: var(--background-secondary, #F2F5F3);
+  --omm-control-bg: var(--background-primary, #FFFFFF);
+  --omm-border: var(--background-modifier-border, #CFDAD5);
+  --omm-hover-bg: var(--background-modifier-hover, rgba(15, 82, 71, 0.08));
+  --omm-ink: var(--text-normal, #111C19);
+  --omm-ink-muted: var(--text-muted, #465A54);
+  font-family: var(--font-interface);
+}
+
+.theme-dark .omm-view-root,
+.theme-dark .omm-settings-root {
+  --omm-brand: #148F77;
+  --omm-brand-hover: #107562;
+  --omm-brand-on: #FFFFFF;
+  --omm-brand-soft: rgba(20, 143, 119, 0.18);
+  --omm-brand-border: rgba(20, 143, 119, 0.42);
+  --omm-terracotta: #E06D44;
+  --omm-terracotta-soft: rgba(224, 109, 68, 0.16);
+  --omm-canvas-bg: var(--background-primary, #101715);
+  --omm-surface-bg: var(--background-secondary, #17221F);
+  --omm-control-bg: var(--background-primary, #101715);
+  --omm-border: var(--background-modifier-border, #283B36);
+  --omm-hover-bg: var(--background-modifier-hover, rgba(20, 143, 119, 0.12));
+  --omm-ink: var(--text-normal, #ECF3F0);
+  --omm-ink-muted: var(--text-muted, #9BB0A9);
+}
+
+.omm-view-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--omm-canvas-bg);
+  color: var(--omm-ink);
+  outline: none;
+}
+
+.omm-toolbar,
+.omm-editor-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: var(--omm-surface-bg);
+  border-bottom: 1px solid var(--omm-border);
+}
+
+.omm-btn-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.omm-segmented {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: 8px;
+  background-color: var(--omm-control-bg);
+  border: 1px solid var(--omm-border);
+  gap: 2px;
+}
+
+.omm-segmented-wrap {
+  flex-wrap: wrap;
+}
+
+.omm-seg-btn,
+.omm-action-btn {
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--omm-ink-muted);
+  transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease, transform 0.1s ease;
+}
+
+.omm-action-btn {
+  height: 30px;
+  border: 1px solid var(--omm-border);
+  background-color: var(--omm-control-bg);
+  color: var(--omm-ink);
+}
+
+.omm-seg-btn:hover,
+.omm-action-btn:hover {
+  color: var(--omm-ink);
+  background-color: var(--omm-hover-bg);
+}
+
+.omm-action-btn:active,
+.omm-seg-btn:active {
+  transform: translateY(2px);
+}
+
+.omm-seg-btn.is-active {
+  background-color: var(--omm-brand);
+  color: var(--omm-brand-on);
+  border-color: var(--omm-brand);
+}
+
+.omm-seg-btn:focus-visible,
+.omm-action-btn:focus-visible,
+.omm-node-input:focus-visible {
+  outline: 2px solid var(--omm-brand);
+  outline-offset: 1px;
+}
+
+.omm-node-input {
+  flex: 1 1 200px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid var(--omm-border);
+  background-color: var(--omm-control-bg);
+  color: var(--omm-ink);
+  font-size: 13px;
+}
+
+.omm-toolbar-status {
+  margin-left: auto;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--omm-ink-muted);
+}
+
+.omm-stage {
+  position: relative;
+  flex: 1 1 auto;
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  background-color: var(--omm-canvas-bg);
+}
+
+.omm-stage:active {
+  cursor: grabbing;
+}
+
+.omm-viewport {
+  transform-origin: 0 0;
+  will-change: transform;
+  display: inline-block;
+}
+
+.omm-empty-state {
+  padding: 32px;
+  font-size: 14px;
+  color: var(--omm-ink-muted);
+}
+
+/* Settings Tab */
+.omm-license-card {
+  padding: 16px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid var(--omm-border);
+  background-color: var(--omm-surface-bg);
+}
+
+.omm-license-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.omm-status-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.omm-status-pill.is-pro {
+  background-color: var(--omm-brand-soft);
+  color: var(--omm-brand);
+  border: 1px solid var(--omm-brand-border);
+}
+
+.omm-status-pill.is-free {
+  background-color: var(--omm-terracotta-soft);
+  color: var(--omm-terracotta);
+  border: 1px solid var(--omm-border);
+}
+
+.omm-license-desc {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--omm-ink-muted);
+  line-height: 1.5;
+}
+
+.omm-key-input {
+  font-family: var(--font-monospace);
+  font-size: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .omm-seg-btn,
+  .omm-action-btn {
+    transition: none;
+  }
+  .omm-action-btn:active,
+  .omm-seg-btn:active {
+    transform: none;
+  }
+}
